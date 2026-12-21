@@ -11,7 +11,8 @@
  
   <div align='center'> 
     
-**[新BOOK](https://classof09.atabook.org/)**  **[COLOR MY TREE](https://colormytree.me/2026/01M8T1ESDFBD29SQWFWDQ088CG)**
+**[新BOOK](https://classof09.atabook.org/)**  **[COLOR MY TREE](https://colormytree.me/2026/01M8T1ESDFBD29SQWFWDQ088CG)**  **[STRAWPAGE](https://ponyprize.straw.page)**
+
 
 
  <br><br>
